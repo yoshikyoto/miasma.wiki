@@ -13,5 +13,5 @@ $ pg_ctl -D /usr/local/var/postgres9.5.3 start
 ## sql流す
 
 ```
-psql -U postgres lgtmoon < hoge.sql
+psql -U postgres miasma < hoge.sql
 ```
