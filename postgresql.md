@@ -1,7 +1,7 @@
 ## Create role
 
 ```
-CREATE ROLE cassiopeia WITH LOGIN CREATEDB PASSWORD 'twinfang';
+CREATE ROLE cassiopeia WITH LOGIN CREATEDB PASSWORD 'XXXXXXXX';
 ```
 
 ## 起動
